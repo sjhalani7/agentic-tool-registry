@@ -1,0 +1,17 @@
+{
+  "tool_id": "xquik/rest-api",
+  "status": "verified",
+  "reviewed_by": "contributor-kriptoburak",
+  "reviewed_at": "2026-06-15T01:30:00Z",
+  "evidence": {
+    "official_docs_url": "https://docs.xquik.com/api-reference/overview",
+    "external_references": [
+      "https://xquik.com",
+      "https://docs.xquik.com/api-reference/overview",
+      "https://docs.xquik.com/quickstart",
+      "https://docs.xquik.com/openapi.yaml",
+      "https://docs.xquik.com/mcp/overview"
+    ],
+    "notes": "Contributor review confirmed first-party Xquik docs, API overview, OpenAPI spec, base URL, and API-key authentication."
+  }
+}

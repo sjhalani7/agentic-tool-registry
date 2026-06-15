@@ -1,0 +1,28 @@
+{
+  "id": "xquik/rest-api",
+  "name": "Xquik REST API",
+  "publisher": {
+    "name": "Xquik",
+    "url": "https://xquik.com",
+    "verified": true
+  },
+  "capabilities": [
+    "x-data",
+    "tweet-search",
+    "user-lookup",
+    "followers",
+    "monitors",
+    "webhooks",
+    "extractions",
+    "giveaway-draws",
+    "api-automation",
+    "mcp"
+  ],
+  "description": "Xquik REST API for X (Twitter) data, monitors, webhooks, extractions, giveaway draws, and account automation with API-key auth.",
+  "pricing": "Subscription required for metered API use; pricing is documented at https://docs.xquik.com/guides/billing",
+  "currency": "USD",
+  "payment": {
+    "is_paid": true,
+    "purl_supported": false
+  }
+}

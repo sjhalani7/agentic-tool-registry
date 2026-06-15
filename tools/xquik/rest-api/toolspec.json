@@ -1,0 +1,111 @@
+{
+  "tool_id": "xquik/rest-api",
+  "type": "http",
+  "summary": "Use the Xquik REST API to search tweets, look up users, export X data, create monitors, receive signed webhooks, run giveaway draws, and manage X account actions from backend services or agents.",
+  "auth": {
+    "type": "api_key",
+    "instructions": "Create an API key in the Xquik dashboard and send it with each request as `x-api-key: xq_YOUR_KEY_HERE`. OAuth bearer tokens are also supported for MCP clients."
+  },
+  "external_docs": [
+    {
+      "description": "API overview",
+      "url": "https://docs.xquik.com/api-reference/overview"
+    },
+    {
+      "description": "Quickstart",
+      "url": "https://docs.xquik.com/quickstart"
+    },
+    {
+      "description": "OpenAPI spec",
+      "url": "https://docs.xquik.com/openapi.yaml"
+    },
+    {
+      "description": "MCP overview",
+      "url": "https://docs.xquik.com/mcp/overview"
+    }
+  ],
+  "http": {
+    "base_url": "https://xquik.com/api/v1",
+    "headers": [
+      {
+        "name": "x-api-key",
+        "value": "xq_YOUR_KEY_HERE"
+      },
+      {
+        "name": "Content-Type",
+        "value": "application/json"
+      }
+    ],
+    "endpoints": [
+      {
+        "name": "get-account",
+        "method": "GET",
+        "path": "/account",
+        "description": "Return account plan, credit, monitor, and API usage status for the authenticated Xquik account."
+      },
+      {
+        "name": "search-tweets",
+        "method": "GET",
+        "path": "/x/tweets/search",
+        "description": "Search X tweets with query syntax and cursor pagination.",
+        "query_params": [
+          "q",
+          "cursor"
+        ],
+        "example": {
+          "q": "xquik since:2026-01-01"
+        }
+      },
+      {
+        "name": "get-user",
+        "method": "GET",
+        "path": "/x/users/{id}",
+        "description": "Look up an X user by ID or username."
+      },
+      {
+        "name": "create-monitor",
+        "method": "POST",
+        "path": "/monitors",
+        "description": "Create an account monitor that emits events for new tweets, replies, quotes, or retweets.",
+        "body": {
+          "username": "xquikcom"
+        }
+      },
+      {
+        "name": "list-events",
+        "method": "GET",
+        "path": "/events",
+        "description": "List stored monitor events with cursor pagination.",
+        "query_params": [
+          "monitorId",
+          "after",
+          "limit"
+        ]
+      },
+      {
+        "name": "create-extraction",
+        "method": "POST",
+        "path": "/extractions",
+        "description": "Start a bulk X data extraction job such as followers, replies, reposts, quotes, or tweet search.",
+        "body": {
+          "type": "follower_explorer",
+          "input": {
+            "username": "xquikcom"
+          }
+        }
+      },
+      {
+        "name": "create-webhook",
+        "method": "POST",
+        "path": "/webhooks",
+        "description": "Create an HTTPS webhook endpoint for signed monitor event delivery.",
+        "body": {
+          "url": "https://example.com/webhooks/xquik",
+          "events": [
+            "tweet.new"
+          ]
+        }
+      }
+    ]
+  }
+}
