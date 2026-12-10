@@ -1,0 +1,22 @@
+{
+  "id": "nexoapex/podhoc-mcp",
+  "name": "Podhoc MCP",
+  "publisher": {
+    "name": "Nexo Apex",
+    "url": "https://podhoc.com/",
+    "verified": false
+  },
+  "capabilities": [
+    "podcast-generation",
+    "credit-estimates",
+    "audio-downloads",
+    "voice-selection"
+  ],
+  "description": "Create a private podcast from source material with a chosen duration, language and voice. Check a credit quote first, follow generation and retrieve the finished audio.",
+  "pricing": "Requires an active or trialing Podhoc Pro plan. Generating an episode consumes credits, and the MCP estimate_credits tool returns a quote before creation. See https://podhoc.com/pricing/.",
+  "currency": "EUR",
+  "payment": {
+    "is_paid": true,
+    "purl_supported": false
+  }
+}
