@@ -1,0 +1,15 @@
+{
+  "tool_id": "nexoapex/podhoc-mcp",
+  "status": "revoked",
+  "reviewed_by": "pending-moderator",
+  "reviewed_at": "2026-12-10T15:47:30.804220Z",
+  "evidence": {
+    "official_docs_url": "https://podhoc.com/integrations/ai-agents/",
+    "external_references": [
+      "https://podhoc.com/integrations/ai-agents/",
+      "https://github.com/nexoapex/podhoc-releases",
+      "https://podhoc.com/"
+    ],
+    "notes": "Pending manual moderator review."
+  }
+}

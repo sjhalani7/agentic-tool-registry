@@ -1,0 +1,28 @@
+{
+  "tool_id": "nexoapex/podhoc-mcp",
+  "type": "mcp",
+  "summary": "Hosted Streamable HTTP MCP server for quoting, generating and retrieving personalized podcasts.",
+  "auth": {
+    "type": "api_key",
+    "instructions": "In https://app.podhoc.com/account/api-access, create a delegated key for your own Pro account with scopes, an expiry and a credit ceiling. Send the key in the X-Api-Key header. A separate public MCP at https://api-ext.podhoc.com/v1/mcp/start exposes get_started."
+  },
+  "external_docs": [
+    {
+      "description": "Official setup and agent guide",
+      "url": "https://podhoc.com/integrations/ai-agents/"
+    },
+    {
+      "description": "Public product releases",
+      "url": "https://github.com/nexoapex/podhoc-releases"
+    }
+  ],
+  "mcp": {
+    "server_url": "https://api-ext.podhoc.com/v1/mcp",
+    "capabilities": [
+      "podcast-generation",
+      "credit-estimates",
+      "audio-downloads",
+      "voice-selection"
+    ]
+  }
+}
